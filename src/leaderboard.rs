@@ -1,5 +1,4 @@
-//! Leaderboard presentation data. Source of truth for *scores* remains spot-diff-bench.
-//! This module is a frozen presentation snapshot for the public site.
+//! Leaderboard presentation data. Score SSOT: spot-diff-bench.
 
 #[derive(Clone, Copy)]
 pub struct LeaderboardRow {
@@ -17,41 +16,41 @@ pub struct LeaderboardRow {
     pub notes: &'static str,
 }
 
-/// Official public-preview rows (v0.2.0). Mini pilot marked explicitly.
+/// Public-preview rows. Full multi-model ranking not claimed yet.
 pub const ROWS: &[LeaderboardRow] = &[
     LeaderboardRow {
         rank: "—",
         system: "x-ai/grok-4.5",
-        kind: "VLM pilot",
-        ver: "0.2.0 mini",
+        kind: "VLM pilot (mini)",
+        ver: "0.2.x mini",
         vpi: "0.736",
         change: "0.000*",
         text: "0.873",
-        confusable: "0.625",
+        confusable: "0.625†",
         count: "1.000",
         color: "1.000",
         size: "0.917",
-        notes: "OpenRouter pilot; *strict F1@0.5 localization",
+        notes: "Harness sanity only — not full freeze rank",
     },
     LeaderboardRow {
         rank: "—",
         system: "pixel_oracle",
         kind: "classical CV",
-        ver: "0.2.0",
+        ver: "0.2.1 full",
         vpi: "—",
-        change: "~0.64",
+        change: "0.692",
         text: "—",
         confusable: "—",
         count: "—",
         color: "—",
         size: "—",
-        notes: "change_spot reference only",
+        notes: "change_spot n=128 baseline",
     },
     LeaderboardRow {
         rank: "—",
         system: "perfect_gt",
         kind: "scorer ceiling",
-        ver: "0.2.0",
+        ver: "0.2.1 full",
         vpi: "—",
         change: "1.000",
         text: "—",
@@ -59,13 +58,13 @@ pub const ROWS: &[LeaderboardRow] = &[
         count: "—",
         color: "—",
         size: "—",
-        notes: "change_spot GT cheat",
+        notes: "change_spot n=128",
     },
     LeaderboardRow {
         rank: "—",
         system: "random",
         kind: "chance floor",
-        ver: "0.2.0",
+        ver: "0.2.1 full",
         vpi: "—",
         change: "0.000",
         text: "—",
@@ -73,10 +72,10 @@ pub const ROWS: &[LeaderboardRow] = &[
         count: "—",
         color: "—",
         size: "—",
-        notes: "change_spot random boxes",
+        notes: "change_spot n=128",
     },
 ];
 
-pub const BENCHMARK_VERSION: &str = "0.2.0";
-pub const TOTAL_CASES: &str = "511";
+pub const BENCHMARK_VERSION: &str = "0.2.1";
+pub const TOTAL_CASES: &str = "535";
 pub const TRACK_COUNT: &str = "6";

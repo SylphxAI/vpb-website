@@ -135,7 +135,7 @@ pub fn page_home() -> View {
             section("hero")
                 .surface("hero")
                 .child(
-                    text("eyebrow", "VISION PRECISION BENCH · PUBLIC PREVIEW")
+                    text("eyebrow", "VISION PRECISION BENCH · PUBLIC PREVIEW · NOT A FULL RANKING YET")
                         .surface("shared-vt-hero")
                         .text_size(12.0)
                         .tone(Tone::Accent),
