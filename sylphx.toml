@@ -22,11 +22,10 @@ hostname = "vpb.sylphx.app"
 service = "web"
 redirect_https = true
 
-# Prefer sylphx.ai if org DNS allows custom domains:
-# [[domains]]
-# hostname = "vpb.sylphx.ai"
-# service = "web"
-# redirect_https = true
+[[domains]]
+hostname = "vpb.sylphx.ai"
+service = "web"
+redirect_https = true
 
 [ci]
 production_branches = ["^main$"]

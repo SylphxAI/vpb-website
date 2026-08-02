@@ -12,7 +12,7 @@ use keel_ui::{
 
 use crate::leaderboard::{self, LeaderboardRow, BENCHMARK_VERSION, TOTAL_CASES, TRACK_COUNT};
 
-pub const ORIGIN: &str = "https://vpb.sylphx.com";
+pub const ORIGIN: &str = "https://vpb.sylphx.app";
 
 pub fn routes() -> Vec<AppRoute> {
     vec![
