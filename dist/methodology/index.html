@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Methodology · VPB</title>
+  <meta name="description" content="Vision Precision Bench — multi-track fine-grained vision accuracy for VLMs and agents." />
+  <meta name="robots" content="index,follow" />
+  <meta name="generator" content="keel-ui site_export" />
+  <meta name="theme-color" content="#070b14" />
+  <link rel="canonical" href="https://vpb.sylphx.com/methodology/" />
+  <meta property="og:title" content="Methodology · VPB" />
+  <meta property="og:description" content="Vision Precision Bench — multi-track fine-grained vision accuracy for VLMs and agents." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://vpb.sylphx.com/methodology/" />
+  <meta property="og:site_name" content="Keel" />
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="/keel_host_document.css" />
+  <link rel="prefetch" href="/" as="document" />
+  <link rel="prefetch" href="/leaderboard/" as="document" />
+  <link rel="prefetch" href="/tracks/" as="document" />
+  <link rel="prefetch" href="/methodology/" as="document" />
+  <link rel="prefetch" href="/pilot/" as="document" />
+  <script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[{"@context":"https://schema.org","@type":"WebSite","name":"Vision Precision Bench","url":"https://vpb.sylphx.com/","description":"Multi-track fine-grained vision accuracy for VLMs and agents."},{"@context":"https://schema.org","@type":"Organization","name":"SylphxAI","url":"https://github.com/SylphxAI"},{"@context":"https://schema.org","@type":"WebPage","name":"Methodology · VPB","url":"https://vpb.sylphx.com/methodology/","description":"Vision Precision Bench — multi-track fine-grained vision accuracy for VLMs and agents.","isPartOf":{"@type":"WebSite","url":"https://vpb.sylphx.com/"}},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://vpb.sylphx.com/"},{"@type":"ListItem","position":2,"name":"Methodology","item":"https://vpb.sylphx.com/methodology/"}]}]}
+  </script>
+</head>
+<body>
+  <a class="skip" href="#keel-outlet">Skip to content</a>
+  <div id="keel-static-root" data-keel-path="/methodology" data-keel-ssr="1" data-keel-stream="1">
+    <div id="keel-root" data-keel-id="keel-root" data-keel-layout="stack" data-keel-surface="app-shell"><nav id="nav" data-keel-id="nav" role="navigation" data-keel-layout="wrap" data-keel-surface="nav" aria-label="Primary navigation" style="gap:14px"><a id="brand" data-keel-id="brand" data-keel-surface="brand" style="font-size:16px;color:rgb(89,140,242);padding:2px 4px" href="/" tabindex="0">VPB</a><a id="n_home" data-keel-id="n_home" data-keel-surface="nav-link" style="font-size:14px;color:rgb(89,140,242);padding:2px 4px" href="/" tabindex="0">Home</a><a id="n_lb" data-keel-id="n_lb" data-keel-surface="nav-link" style="font-size:14px;color:rgb(89,140,242);padding:2px 4px" href="/leaderboard" tabindex="0">Leaderboard</a><a id="n_tr" data-keel-id="n_tr" data-keel-surface="nav-link" style="font-size:14px;color:rgb(89,140,242);padding:2px 4px" href="/tracks" tabindex="0">Tracks</a><a id="n_me" data-keel-id="n_me" data-keel-surface="nav-link-active" style="font-size:14px;color:rgb(89,140,242);padding:2px 4px" href="/methodology" tabindex="0" aria-current="page">Methodology</a><a id="n_pi" data-keel-id="n_pi" data-keel-surface="nav-link" style="font-size:14px;color:rgb(89,140,242);padding:2px 4px" href="/pilot" tabindex="0">Pilot</a><a id="n_gh" data-keel-id="n_gh" data-keel-surface="nav-link" style="font-size:14px;color:rgb(89,140,242);padding:2px 4px" href="https://github.com/SylphxAI/spot-diff-bench" tabindex="0">GitHub</a></nav><main id="keel-outlet" data-keel-id="keel-outlet" data-keel-layout="stack" data-keel-surface="outlet" data-keel-outlet="1" data-keel-vt="keel-keel-outlet" aria-label="Main content"><div id="methodology" data-keel-id="methodology" data-keel-layout="stack" style="gap:20px"><span id="eyebrow" data-keel-id="eyebrow" style="font-size:12px;color:rgb(125,194,255)">METHODOLOGY</span><h1 id="h1" data-keel-id="h1" style="font-size:36px">Reliable by construction</h1><section id="m1" data-keel-id="m1" data-keel-layout="stack" data-keel-surface="panel"><h2 id="m1h" data-keel-id="m1h" style="font-size:22px">Versioning</h2><span id="m1b" data-keel-id="m1b" style="max-width:780px;font-size:16px;color:rgb(148,163,189)">SemVer for the public claim surface. v0.2.0 freezes 511 cases. Changing metrics or cases bumps the version — silent patch freezes are forbidden.</span></section><section id="m2" data-keel-id="m2" data-keel-layout="stack" data-keel-surface="panel"><h2 id="m2h" data-keel-id="m2h" style="font-size:22px">Scoring</h2><span id="m2b" data-keel-id="m2b" style="max-width:780px;font-size:16px;color:rgb(148,163,189)">Primary metrics are deterministic (IoU match, exact string, integers). VPI is a disclosed weighted mean; missing tracks make VPI null.</span></section><section id="m3" data-keel-id="m3" data-keel-layout="stack" data-keel-surface="panel"><h2 id="m3h" data-keel-id="m3h" style="font-size:22px">Contamination</h2><span id="m3b" data-keel-id="m3b" style="max-width:780px;font-size:16px;color:rgb(148,163,189)">Synthetic seed-locked SSOT for public preview. Real annotated packs are planned for 1.0 under the same schemas.</span></section><section id="m4" data-keel-id="m4" data-keel-layout="stack" data-keel-surface="panel"><h2 id="m4h" data-keel-id="m4h" style="font-size:22px">Scale policy</h2><span id="m4b" data-keel-id="m4b" style="max-width:780px;font-size:16px;color:rgb(148,163,189)">~500 multi-track cases matches Lite/Verified-style public boards: enough cells for curves, cheap enough for multi-model runs. 0.3 targets 1k–1.5k; 1.0 targets ≥2k + real images.</span></section></div></main><footer id="foot" data-keel-id="foot" role="contentinfo" data-keel-layout="wrap" data-keel-surface="footer" aria-label="Site footer" style="gap:12px"><span id="f1" data-keel-id="f1" style="font-size:12px;color:rgb(148,163,189)">Vision Precision Bench v0.2.1 · SylphxAI</span><a id="f_gh" data-keel-id="f_gh" data-keel-surface="nav-link" style="font-size:12px;color:rgb(89,140,242);padding:2px 4px" href="https://github.com/SylphxAI/spot-diff-bench" tabindex="0">spot-diff-bench</a><a id="f_keel" data-keel-id="f_keel" data-keel-surface="nav-link" style="font-size:12px;color:rgb(89,140,242);padding:2px 4px" href="https://github.com/SylphxAI/keel" tabindex="0">Built on Keel</a></footer></div>
+  </div>
+  <script src="/keel_site_host.js" defer></script>
+  <script src="/keel_dom_host.js" defer></script>
+</body>
+</html>

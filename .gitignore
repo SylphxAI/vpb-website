@@ -1,5 +1,5 @@
 /target
-/dist
 .venv
 *.swp
 .DS_Store
+# dist/ is the Platform deploy artifact (static HostDocument export)

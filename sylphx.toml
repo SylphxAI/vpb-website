@@ -1,0 +1,33 @@
+version = "1"
+
+[project]
+name = "VPB Website"
+description = "Vision Precision Bench public leaderboard (Keel HostDocument static export)"
+default_env = "production"
+
+[build]
+buildpack = "dockerfile"
+dockerfile = "Dockerfile"
+context = "."
+
+[[services]]
+name = "web"
+type = "web"
+# static container; platform probes /healthz
+command = "nginx -g 'daemon off;'"
+http_port = 8080
+
+[[domains]]
+hostname = "vpb.sylphx.app"
+service = "web"
+redirect_https = true
+
+# Prefer sylphx.ai if org DNS allows custom domains:
+# [[domains]]
+# hostname = "vpb.sylphx.ai"
+# service = "web"
+# redirect_https = true
+
+[ci]
+production_branches = ["^main$"]
+preview_deploys = true
