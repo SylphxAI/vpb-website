@@ -1,0 +1,4 @@
+# Local monorepo dogfood: prefer path checkouts of keel next to this repo.
+[patch."https://github.com/SylphxAI/keel"]
+keel-app = { path = "../keel/crates/keel-app" }
+keel-ui = { path = "../keel/crates/keel-ui" }
