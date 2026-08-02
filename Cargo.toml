@@ -15,8 +15,8 @@ name = "export-pages"
 path = "src/bin/export_pages.rs"
 
 [dependencies]
-# Pin: see KEEL_PIN. Local path patch via .cargo/config.toml when ../keel exists.
-keel-app = { git = "https://github.com/SylphxAI/keel", rev = "ca26c335b3d2a9a4779523e56f1ade93802025c6" }
-keel-ui = { git = "https://github.com/SylphxAI/keel", rev = "ca26c335b3d2a9a4779523e56f1ade93802025c6" }
+# See KEEL_PIN. Local monorepo uses .cargo/config.toml path patch when ../keel exists.
+keel-app = { git = "https://github.com/SylphxAI/keel", rev = "80568dfb7dd961905eee0dfc75366a101eeb3e68" }
+keel-ui = { git = "https://github.com/SylphxAI/keel", rev = "80568dfb7dd961905eee0dfc75366a101eeb3e68" }
 serde = { version = "1", features = ["derive"] }
 serde_json = "1"
