@@ -1,0 +1,18 @@
+name: CI
+on:
+  push:
+    branches: [main]
+  pull_request:
+  merge_group:
+jobs:
+  pass:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: static image contract
+        run: |
+          test -f Dockerfile
+          test -f nginx.conf
+          test -d dist
+          grep -q 'nginx-unprivileged' Dockerfile
+          grep -q 'listen 8080' nginx.conf
